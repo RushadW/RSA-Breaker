@@ -6,6 +6,15 @@ Given each student's public key `(e, n)` and their partner's ciphertext `c`, the
 
 ---
 
+## Files
+
+| File | Role |
+|---|---|
+| `cse548_rsa_partners_updated.csv` | **Input** — student RSA public keys, ciphertext, and partner assignments |
+| `RSA_Results_carmichaels.csv` | **Output** — same rows with `d` and `plaintext` filled in by the script |
+
+---
+
 ## Setup
 
 **Install dependencies:**
